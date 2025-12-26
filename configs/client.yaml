@@ -1,0 +1,23 @@
+# tuno 클라이언트 설정
+
+# 터널 서버 주소
+server: "tunnel.example.com:4443"
+
+# 인증 토큰
+token: "your-secret-token"
+
+# 기본 서브도메인 (선택)
+subdomain: ""
+
+# 재연결 설정
+reconnect:
+  enabled: true
+  # 최대 재시도 횟수 (0=무제한)
+  max_retries: 0
+  # 재시도 간격 (초)
+  interval: 5
+
+# 로깅
+logging:
+  level: "info"
+  format: "console"

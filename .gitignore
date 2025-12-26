@@ -1,0 +1,30 @@
+# 빌드 결과물
+bin/
+
+# 개발 환경
+dev/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# 환경 설정
+.env
+.env.local
+*.local.yaml

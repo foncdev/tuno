@@ -1,0 +1,42 @@
+# tunod 서버 설정
+
+server:
+  # HTTP 요청 수신 포트
+  http_port: 80
+  # HTTPS 요청 수신 포트 (TLS 설정 시)
+  https_port: 443
+  # 터널 연결 포트
+  tunnel_port: 4443
+  # 베이스 도메인
+  domain: "tunnel.example.com"
+
+# TLS 설정 (선택)
+tls:
+  enabled: false
+  cert_file: ""
+  key_file: ""
+  # Let's Encrypt 자동 인증서
+  auto_cert: false
+  auto_cert_email: ""
+
+# 인증 설정
+auth:
+  # 토큰 기반 인증 사용
+  enabled: true
+  # 허용된 토큰 목록 (운영 환경에서는 DB 사용 권장)
+  tokens:
+    - "your-secret-token"
+
+# 로깅
+logging:
+  level: "info"  # debug, info, warn, error
+  format: "json" # json, console
+
+# 제한
+limits:
+  # 최대 동시 연결 수
+  max_connections: 100
+  # 연결당 최대 대역폭 (bytes/sec, 0=무제한)
+  max_bandwidth: 0
+  # 요청 타임아웃 (초)
+  request_timeout: 30
